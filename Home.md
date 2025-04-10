@@ -29,4 +29,9 @@ Utilizamos uma organização em coluna única e centralizada com Cards que apres
 
 
 
+# Descrição do Arquivo JSON
+
+O arquivo foi retirado do site IMDb, site este feito para avaliações e catálogos de filmes em banco de dados. O retirado contém 15 atributos, porém foram utilizados apenas 5 atributos, sendo eles: title, year, director, rating e idImdb. Transcritos como: Nome, Ano, Diretor, Avaliacao e Id, respectivamente. 
+
+
 
